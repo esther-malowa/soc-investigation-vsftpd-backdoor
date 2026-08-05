@@ -34,7 +34,7 @@ All testing was performed against systems I own and operate personally, fully is
 
 **Critical: vsftpd 2.3.4 Backdoor (CVE-2011-2523)**
 
-The target was running vsftpd 2.3.4, a version containing a malicious backdoor inserted into the official source distribution in 2011. Exploiting this backdoor via Metasploit granted immediate root access to the system with a single, unauthenticated request — no credentials, no privilege escalation, no user interaction required.
+The target was running vsftpd 2.3.4, a version containing a malicious backdoor inserted into the official source distribution in 2011. Exploiting this backdoor via Metasploit granted immediate root access to the system with a single, unauthenticated request no credentials, no privilege escalation, no user interaction required.
 
 ---
 
@@ -66,24 +66,22 @@ Full mapping, evidence, and technical detail are in the report.
 ---
 
 ##  Repository Structure
-soc-investigation-vsftpd-backdoor/
-├── README.md
-├── report/
-│ └── SOC_Incident_Report_Esther_Ooko.pdf # Full written incident report
-├── evidence/
-│ ├── nmap_scan.txt # Full reconnaissance scan output
-│ ├── exploit_log.txt # Metasploit exploitation session
-│ ├── auth_log_syslog.txt # Target-side log evidence + netstat
-│ └── screenshots/
-│ ├── 02_exploit_success.png # Meterpreter session established
-│ ├── 03_root_access.png # Root access + account enumeration
-│ └── 04_netstat_c2.png # Live C2 connection confirmed
 
----
+- **README.md**
+- **report/**
+  - `SOC_Incident_Report_Esther_Ooko.pdf` — Full written incident report
+- **evidence/**
+  - `nmap_scan.txt` — Full reconnaissance scan output
+  - `exploit_log.txt` — Metasploit exploitation session
+  - `auth_log_syslog.txt` — Target-side log evidence + netstat
+  - **screenshots/**
+    - `02_exploit_success.png` — Meterpreter session established
+    - `03_root_access.png` — Root access + account enumeration
+    - `04_netstat_c2.png` — Live C2 connection confirmed
 
 ##  Full Report
 
-The complete incident report — including executive summary, timeline, detailed findings, indicators of compromise, MITRE ATT&CK mapping, Cyber Kill Chain mapping, impact assessment, and recommendations — is available here:
+The complete incident report - including executive summary, timeline, detailed findings, indicators of compromise, MITRE ATT&CK mapping, Cyber Kill Chain mapping, impact assessment, and recommendations  is available here:
 
 **[ SOC Incident Investigation Report (PDF)](./report/SOC_Incident_Report_Esther Ooko.pdf)**
 
