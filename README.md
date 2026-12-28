@@ -56,8 +56,7 @@ The target was running vsftpd 2.3.4, a version containing a malicious backdoor i
 |---|---|---|
 | Reconnaissance | Active Scanning | T1595 |
 | Initial Access | Exploit Public-Facing Application | T1190 |
-| Privilege Escalation | Exploitation for Privilege Escalation | T1068 |
-| Command and Control | Application Layer Protocol | T1071 |
+| Command and Control | Non-Application Layer Protocol | T1095 |
 | Discovery | System Information Discovery / Account Discovery | T1082 / T1087 |
 | Defense Evasion | Indicator Removal: Clear Linux or Mac System Logs | T1070.002 |
 
@@ -83,7 +82,7 @@ Full mapping, evidence, and technical detail are in the report.
 
 The complete incident report - including executive summary, timeline, detailed findings, indicators of compromise, MITRE ATT&CK mapping, Cyber Kill Chain mapping, impact assessment, and recommendations  is available here:
 
-**[ SOC Incident Investigation Report (PDF)](./report/SOC_Incident_Report_Esther Ooko.pdf)**
+**[SOC Incident Investigation Report (PDF)](./report/SOC_Incident_Report_Esther_Ooko.pdf)**
 
 ---
 
@@ -111,4 +110,4 @@ This project was conducted entirely within a private, isolated lab environment a
 ##  Author
 
 **Esther Ooko**
-[LinkedIn](https://linkedin.com/in/esther-malowa-775345263) · estherooko212@gmail.com
+[LinkedIn](https://www.linkedin.com/in/esther-ooko-775345263/) · estherooko212@gmail.com
